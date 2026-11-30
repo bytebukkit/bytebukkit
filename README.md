@@ -3,7 +3,7 @@
 <div align="center">
 
 # Welcome to my profile!
--- @bytebukkit --
+`@bytebukkit`
 
 </div>
 
